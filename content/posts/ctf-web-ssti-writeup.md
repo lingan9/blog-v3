@@ -1,10 +1,10 @@
 ---
-title: "CTF Web 刷题笔记：SSTI、文件上传、JWT 伪造与命令执行绕过"
+title: "五象极限 Web方向 WP"
 date: 2026-12-14 19:30:00
 updated: 2026-12-14 19:30:00
 categories: [安全]
-tags: [SSTI, CTF, Web安全, 文件上传, JWT, RCE, Jinja2, PHP]
-description: "一份 CTF Web 方向的刷题笔记：从 Jinja2 SSTI 的 WAF 双写绕过，到 nginx + .user.ini 文件上传、JWT 密钥爆破伪造管理员、以及 PHP 命令执行的各类绕过手法，附完整 payload 与原理分析。"
+tags: [SSTI, CTF, Web安全, 文件上传, JWT, RCE, Jinja2, PHP, 五象极限]
+description: "五象极限 CTF Web 方向的 WriteUp：从 Jinja2 SSTI 的 WAF 双写绕过，到 nginx + .user.ini 文件上传、JWT 密钥爆破伪造管理员、以及 PHP 命令执行的各类绕过手法，附完整 payload 与原理分析。"
 ---
 
 ## 1. 小睦の名片生成器
