@@ -6,7 +6,10 @@ categories: [安全]
 tags: [SSTI, CTF, Web安全, 文件上传, JWT, RCE, Jinja2, PHP, 五象极限]
 description: "五象极限 CTF Web 方向的 WriteUp：从 Jinja2 SSTI 的 WAF 双写绕过，到 nginx + .user.ini 文件上传、JWT 密钥爆破伪造管理员、以及 PHP 命令执行的各类绕过手法，附完整 payload 与原理分析。"
 image: "/cover-wuxiang.jpg"
+recommend: 1
 ---
+
+![五象极限 Web方向 WriteUp 封面](/cover-wuxiang.jpg)
 
 ## 1. 小睦の名片生成器
 
